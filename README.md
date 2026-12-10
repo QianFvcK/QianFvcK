@@ -1,4 +1,4 @@
-<h1 align="center">Hai 👋, Saya Rezky Adrian Saputra Ali ( Qian )</h1>
+<h1 align="center">Hai 👋, Saya Rezky Adrian Saputra Ali</h1>
 <h3 align="center">Seorang pengembang frontend yang bersemangat dari Indonesia</h3>
 
 - 🔭 Saat ini saya sedang mengerjakan **Kelas Database Absensi**
