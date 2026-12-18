@@ -11,7 +11,7 @@
 
 <h3 align="left">Terhubung dengan saya:</h3>
 <p align="left">
-  <a href="https://instagram.com/rzkyadriansput" target="_blank" rel="noreferrer">
+  <a href="https://instagram.com/rzkkydrian" target="_blank" rel="noreferrer">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rzkyadriansput" height="30" width="40" />
   </a>
 </p>
